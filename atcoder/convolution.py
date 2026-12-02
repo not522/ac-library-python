@@ -27,7 +27,7 @@ def _butterfly(a: typing.List[Modint]) -> None:
             ie = ie * ie
         sum_e = [Modint(0)] * 30
         now = Modint(1)
-        for i in range(cnt2 - 2):
+        for i in range(cnt2 - 1):
             sum_e[i] = es[i] * now
             now *= ies[i]
         _sum_e[a[0].mod()] = sum_e
@@ -70,7 +70,7 @@ def _butterfly_inv(a: typing.List[Modint]) -> None:
             ie = ie * ie
         sum_ie = [Modint(0)] * 30
         now = Modint(1)
-        for i in range(cnt2 - 2):
+        for i in range(cnt2 - 1):
             sum_ie[i] = ies[i] * now
             now *= es[i]
         _sum_ie[a[0].mod()] = sum_ie
